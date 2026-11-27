@@ -1,12 +1,16 @@
-﻿# CMakeList.txt: projekt CMake dla elementu Airsoft_Calculator, dołącz źródło i zdefiniuj
-# tutaj logikę specyficzną dla projektu.
-#
+﻿cmake_minimum_required(VERSION 3.20)
+project(Airsoft_Calculator LANGUAGES CXX)
 
-# Dodaj źródło do pliku wykonywalnego tego projektu.
-add_executable (Airsoft_Calculator "Airsoft_Calculator.cpp" "Airsoft_Calculator.h")
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-if (CMAKE_VERSION VERSION_GREATER 3.12)
-  set_property(TARGET Airsoft_Calculator PROPERTY CXX_STANDARD 20)
-endif()
+include(FetchContent)
+FetchContent_Declare(
+  ftxui
+  GIT_REPOSITORY https://github.com/ArthurSonzogni/FTXUI.git
+  GIT_TAG v5.0.0
+)
+FetchContent_MakeAvailable(ftxui)
 
-# TODO: Dodaj testy i zainstaluj elementy docelowe w razie potrzeby.
+add_executable(Airsoft_Calculator "Airsoft_Calculator.cpp" "Airsoft_Calculator.h")
+target_link_libraries(Airsoft_Calculator PRIVATE ftxui::screen ftxui::dom ftxui::component)
