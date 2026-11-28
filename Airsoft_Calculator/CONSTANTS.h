@@ -17,11 +17,17 @@
 #include <string>
 #include <vector>
 
+#include <ftxui/component/component.hpp>
+#include <ftxui/component/screen_interactive.hpp>
+#include <ftxui/dom/canvas.hpp>
+#include <ftxui/dom/elements.hpp>
+#include <ftxui/screen/terminal.hpp>
+
 using namespace ftxui;
 
 // ---------------------------------------------------------------------------
-    // Constants
-    // ---------------------------------------------------------------------------
+// Constants
+// ---------------------------------------------------------------------------
 constexpr double kPi = std::numbers::pi;
 constexpr double kFpsToMps = 0.3048;
 

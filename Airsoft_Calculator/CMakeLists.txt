@@ -12,5 +12,5 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(ftxui)
 
-add_executable(Airsoft_Calculator "Airsoft_Calculator.cpp" "Airsoft_Calculator.h")
+add_executable(Airsoft_Calculator "Airsoft_Calculator.cpp" "CONSTANTS.h" "CalculatorMethods.h")
 target_link_libraries(Airsoft_Calculator PRIVATE ftxui::screen ftxui::dom ftxui::component)
