@@ -47,7 +47,7 @@ constexpr double kRefAirVolCm3 =
 constexpr double kLooseClearanceMm = 0.15;
 
 // UI
-constexpr int kLeftPanelWidth = 42;
+constexpr int kLeftPanelWidth = 46;
 
 // ---------------------------------------------------------------------------
 // Model
@@ -58,7 +58,7 @@ struct BallisticsInput {
     int bb_diam_hundredths_mm = 595;  // 595 -> 5.95 mm
     int hopup_pct = 35;               // 0..100 %
     int angle_deg = 0;                // -10..15 deg
-    int launch_height_cm = 150;       // height the shot leaves from (20..200 cm)
+    int launch_height_cm = 170;       // height the shot leaves from (20..200 cm)
 
     int barrel_bore_hundredths_mm = 603;  // 603 -> 6.03 mm inner diameter
     int barrel_length_mm = 363;           // inner barrel length

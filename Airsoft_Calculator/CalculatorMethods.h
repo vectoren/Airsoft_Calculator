@@ -1,20 +1,4 @@
 #pragma once
-
-#include <iostream>
-
-#include <algorithm>
-#include <cmath>
-#include <ftxui/component/component.hpp>
-#include <ftxui/component/screen_interactive.hpp>
-#include <ftxui/dom/canvas.hpp>
-#include <ftxui/dom/elements.hpp>
-#include <iomanip>
-#include <numbers>
-#include <sstream>
-#include <string>
-#include <vector>
-
-
 #include "CONSTANTS.h"
 
 PowerReport computePower(const BallisticsInput& in) {
